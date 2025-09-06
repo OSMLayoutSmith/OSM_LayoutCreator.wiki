@@ -1,6 +1,6 @@
 # Welcome to the OSMTracker Layout Creator Wiki!
 
-Welcome to the official wiki for the OSMTracker Layout Creator. This web-based tool is designed to help you create, customize, and manage layouts for the [OSMTracker](https://github.com/osmtracker/osmtracker-android) Android application.
+Welcome to the official wiki for the OSMTracker Layout Creator. This web-based tool is designed to help you create, customize, and manage layouts for the [OSMTracker](https://github.com/labexp/osmtracker-android) Android application.
 
 Whether you're mapping specific features for OpenStreetMap or building a custom layout for your team, this tool simplifies the process without needing to manually edit XML files.
 
