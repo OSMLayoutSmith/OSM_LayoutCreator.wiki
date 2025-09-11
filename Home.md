@@ -24,4 +24,13 @@ Creating a new layout is straightforward:
 2.  **Add Languages:** Select the languages you want to support in your layout.
 3.  **Add Buttons:** Upload a PNG icon, give your button a name, and add it to the layout.
 4.  **Organize:** Edit buttons to assign them to subfolders, creating a structured and easy-to-navigate interface.
-5.  **Download:** Once you're done, click the "Download Layout as .ZIP
+5.  **Download:** Once you're done, click the "Download Layout as .ZIP" button to get your packaged layout.
+
+## Layout File Structure
+
+When you export your project, the tool generates a `.zip` file with the following structure, which is compatible with OSMTracker:
+* **`metadata/yourLayoutName.xml`**: Contains the layout's metadata, such as the name, author, and supported languages.
+* **`yourLayoutName/`**: This folder contains all files related to the layout.
+    * **`yourLayoutName_icons/`**: This is where all the custom icons you've uploaded are stored.
+    * **`en.xml`, `es.xml`, etc.**: These XML files define the button structure for each language.
+    * **`README.md`**: A text file with the description of your layout.
