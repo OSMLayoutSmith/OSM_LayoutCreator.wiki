@@ -8,14 +8,9 @@ Welcome! This guide will walk you through creating, customizing, and exporting y
 
 The interface is divided into two main sections: the **Main Panel** on the left, where you'll do most of the configuration, and the **Phone Mockup** on the right, which gives you a live preview.
 
-![Main Interface](
-<img width="1904" height="911" alt="image" src="https://github.com/user-attachments/assets/5401cc18-66bc-47a3-8450-56f56d6e8106" />
-
-***
-)
-![Phone Mockup](
-<img width="1604" height="8132" alt="osmlayoutsmith github io_OSM_LayoutCreator_(Samsung Galaxy S8+)" src="https://github.com/user-attachments/assets/ef052efc-035d-43ba-b853-fd25e63f1210" />
-)
+<img src="https://github.com/user-attachments/assets/5401cc18-66bc-47a3-8450-56f56d6e8106" alt="Main Interface" width="1200"/>
+<br>
+<img src="https://github.com/user-attachments/assets/ef052efc-035d-43ba-b853-fd25e63f1210" alt="Phone Mockup" width="450"/>
 
 * **A. Main Panel:** This is your primary workspace. It contains fields for your layout's name, description, and README text. This is also where you'll manage languages, upload icons, and add or edit buttons.
 * **B. Phone Mockup:** This area shows a live preview of how your layout will look and function on a device. It always includes default buttons for voice recording, taking a photo, and adding a text note.
@@ -69,4 +64,4 @@ Clicking on **Upload/Download settings** in the navigation bar opens a configura
 
 * **Download from GitHub:** This allows you to fetch an existing layout directly from a GitHub repository, making it easy to edit or build upon community-shared layouts.
 * **Upload to GitHub:** After creating your layout, you can upload it directly to a GitHub repository to share with others.
-* **Start from local ZIP:** If you have an existing layout `.zip` file, you can upload it here to continue editing where you left off.> 1. `![alt](url)`
+* **Start from local ZIP:** If you have an existing layout `.zip` file, you can upload it here to continue editing where you left off.
